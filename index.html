@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Allu Hima Priya | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-color: #0d0d1f;
+      --section-bg: #14142b;
+      --card-bg: #1f1f3d;
+      --text-color: #e6e6f0;
+      --highlight: #b387f5;
+    }
+
+    [data-theme="light"] {
+      --bg-color: #ffffff;
+      --section-bg: #f0f0ff;
+      --card-bg: #ffffff;
+      --text-color: #222;
+      --highlight: #6a0dad;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      transition: background-color 0.5s ease, color 0.5s ease;
+    }
+
+    h2, h3, h4 {
+      color: var(--highlight);
+    }
+
+    .bg-dark-section {
+      background-color: var(--section-bg);
+      padding: 60px 0;
+    }
+
+    .section {
+      padding: 60px 0;
+    }
+
+    .btn-custom {
+      background: linear-gradient(to right, #7f5af0, #635bff);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 20px;
+      color: var(--text-color);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 4px 25px rgba(122, 92, 255, 0.3);
+    }
+
+    .navbar {
+      background-color: var(--section-bg);
+    }
+
+    .navbar-brand {
+      color: var(--highlight);
+      font-weight: bold;
+    }
+
+    .nav-link {
+      color: var(--text-color) !important;
+    }
+
+    .nav-link:hover {
+      color: #ffffff !important;
+    }
+
+    footer {
+      background-color: var(--section-bg);
+      padding: 20px 0;
+    }
+
+    .toggle-btn {
+      cursor: pointer;
+      padding: 6px 12px;
+      font-size: 14px;
+      border: none;
+      background-color: transparent;
+      color: var(--text-color);
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark shadow">
+    <div class="container">
+      <a class="navbar-brand" href="#">Hima Priya</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item">
+            <button class="toggle-btn" onclick="toggleTheme()">🌙 / ☀️</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="text-center section">
+    <div class="container">
+      <h1>Hi, I'm <span style="color: var(--highlight);">Allu Hima Priya</span></h1>
+      <p class="lead">UI/UX Designer | Web Developer | Future Innovator</p>
+      <p>Final-year B.Tech (CSE – AI/ML) student passionate about creating beautiful, user-centered digital experiences and innovative AI solutions.</p>
+      <a href="mailto:himapriya2018@gmail.com" class="btn btn-custom me-3">Download Resume</a>
+      <a href="#contact" class="btn btn-outline-light">Get In Touch</a>
+    </div>
+  </header>
+
+  <section id="about" class="bg-dark-section text-center">
+    <div class="container">
+      <h2>About Me</h2>
+      <p class="mt-4">I’m a passionate B.Tech (CSE - AI/ML) student from Garden City University, Bangalore, driven by the intersection of technology and human-centered design. With a strong foundation in UI/UX and Web Development, I love crafting elegant, impactful solutions through both design and development. Always curious, always building.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="section text-center">
+    <div class="container">
+      <h2>My Skills</h2>
+      <div class="row mt-4">
+        <div class="col-md-3">
+          <div class="card">Programming<br>Python, C, C++, JavaScript</div>
+        </div>
+        <div class="col-md-3">
+          <div class="card">Web Dev<br>HTML, CSS, Responsive Design</div>
+        </div>
+        <div class="col-md-3">
+          <div class="card">Design Tools<br>Figma, UI/UX, Prototyping</div>
+        </div>
+        <div class="col-md-3">
+          <div class="card">AI/ML<br>Machine Learning, Data Analysis</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="bg-dark-section text-center">
+    <div class="container">
+      <h2>My Experience</h2>
+      <div class="card mt-4">
+        <h4>UI/UX Design Intern — InternPe (Jun - Jul 2025)</h4>
+        <ul class="list-unstyled">
+          <li>Designed user interfaces for food and coffee apps</li>
+          <li>Built e-commerce dashboards and newsletters</li>
+          <li>Used Figma and UX best practices</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Web Development Intern — Nerds and Geeks Pvt Ltd</h4>
+        <ul class="list-unstyled">
+          <li>Developed interactive frontend interfaces</li>
+          <li>Built full-stack modules with collaborative teams</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section text-center">
+    <div class="container">
+      <h2>My Projects</h2>
+      <div class="row mt-4">
+        <div class="col-md-6">
+          <div class="card">
+            <h5>Mood Minder</h5>
+            <p>Mood tracking mobile app with smart animations</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card">
+            <h5>Job Finder Website</h5>
+            <p>Mobile responsive job portal with API integration</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card">
+            <h5>ChronoClash RPG</h5>
+            <p>AI-based RPG game using Godot Engine</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card">
+            <h5>Wheelchair IoT Monitor</h5>
+            <p>Fall detection + vitals monitor with Arduino</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications" class="bg-dark-section text-center">
+    <div class="container">
+      <h2>Certifications</h2>
+      <ul class="list-unstyled mt-4">
+        <li>Basics of Business Communication</li>
+        <li>Language Principle & Finite Automata</li>
+        <li>Digital Marketing</li>
+        <li>Linux Tutorial - Great Learning</li>
+        <li>Infosys Springboard, Cisco, Coursera Modules</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="section text-center">
+    <div class="container">
+      <h2>Get In Touch</h2>
+      <p>Email: <a href="mailto:himapriya2018@gmail.com">himapriya2018@gmail.com</a></p>
+      <p>Phone: +91 93814 73606</p>
+      <p>Location: Bangalore, India</p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/allu-hima-priya-a61461288" target="_blank">Profile</a> | GitHub: <a href="https://github.com/HimaPriya2004" target="_blank">Code</a></p>
+    </div>
+  </section>
+
+  <footer class="text-center">
+    <p>© 2025 Allu Hima Priya | UI/UX Designer | Web Developer</p>
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      const currentTheme = document.documentElement.getAttribute("data-theme");
+      if (currentTheme === "light") {
+        document.documentElement.removeAttribute("data-theme");
+      } else {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
